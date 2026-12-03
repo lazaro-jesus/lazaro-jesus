@@ -6,8 +6,8 @@ Desarrollador en La Habana, Cuba. Construyo scripts y automatizaciones, bots de 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) (aprendiendo)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) (aprendiendo)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 
 ## Tecnologías
 
@@ -29,5 +29,3 @@ Bots de Telegram: pyTelegramBotAPI · python-telegram-bot · Pyrogram
 ## Contacto
 
 lazarojrg1998@gmail.com
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=lazaro-jesus&show_icons=true)
